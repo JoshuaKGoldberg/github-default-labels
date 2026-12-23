@@ -6,6 +6,11 @@ export interface GitHubDefaultLabel {
 
 export const githubDefaultLabels = [
 	{
+		color: "f143ab",
+		description: "Indicates a barrier affecting people with disabilities",
+		name: "accessibility",
+	},
+	{
 		color: "d73a4a",
 		description: "Indicates an unexpected problem or unintended behavior",
 		name: "bug",
