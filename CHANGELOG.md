@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.2.0](https://github.com/JoshuaKGoldberg/github-default-labels/compare/0.1.2...0.2.0) (2026-12-23)
+
+### Features
+
+- add accessibility label ([#480](https://github.com/JoshuaKGoldberg/github-default-labels/issues/480)) ([3f45a93](https://github.com/JoshuaKGoldberg/github-default-labels/commit/3f45a936912e01f1a1628d15cf0e2c47f45ea515)), closes [#479](https://github.com/JoshuaKGoldberg/github-default-labels/issues/479)
+
 ## [0.1.2](https://github.com/JoshuaKGoldberg/github-default-labels/compare/0.1.1...0.1.2) (2026-11-24)
 
 ### Bug Fixes
